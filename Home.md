@@ -15,8 +15,14 @@ composer require smith/ultimate-kopokopo
 
 ## Initialisation
 
+Run 
+
+```php artisan vendor:publish --all ```
+
+Then...
 
 At your project root, create a .env file and in it set the consumer key and consumer secret as follows
+
 
 ```php
 //Store your ID,SECRET,KEYS and BASE URL

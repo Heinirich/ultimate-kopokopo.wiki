@@ -18,7 +18,7 @@ composer require smith/ultimate-kopokopo
 
 At your project root, create a .env file and in it set the consumer key and consumer secret as follows
 
-```
+```php
 //Store your ID,SECRET,KEYS and BASE URL
 K2_CLIENT_ID=''
 K2_CLIENT_SECRET=''

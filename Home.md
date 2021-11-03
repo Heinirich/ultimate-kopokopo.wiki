@@ -1,7 +1,6 @@
 # Smith Kopokopo PHP SDK
 
 
-
 This is a module to assist php developers in consuming Kopokopo's API
 
 ## Installation
@@ -19,14 +18,13 @@ composer require smith/ultimate-kopokopo
 
 At your project root, create a .env file and in it set the consumer key and consumer secret as follows
 
-```php
+```
 //Store your ID,SECRET,KEYS and BASE URL
 K2_CLIENT_ID=''
 K2_CLIENT_SECRET=''
 K2_BASE_URL=''
 K2_API_KEY=''
-
-'''
+```
 
 ## Configurations
 The package should be configured with your client id and client secret which you can get from your account on the kopokopo's app
